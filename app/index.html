@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeBudget — The Prasetyo Family Budget</title>
+<meta name="description" content="HomeBudget keeps one household's money in one place: income, spending, bills, savings goals and monthly reports.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/dashboard"><span class="brand-mark">$</span> HomeBudget</a>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budget" data-route="budget">Budget planner</a>
+    <a href="#/bills" data-route="bills">Bills &amp; reminders</a>
+    <a href="#/goals" data-route="goals">Savings goals</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+  <div class="household">The Prasetyo Family &middot; November 2026</div>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer class="foot">
+  <p>HomeBudget is a demo household budget planner. Your changes are saved in this browser only (localStorage) — use <button type="button" class="linklike" id="reset-demo">Reset demo data</button> to restore the sample household.</p>
+  <p>Sample household: Daniel &amp; Maya Prasetyo, two kids, one dog. All figures in US dollars.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
